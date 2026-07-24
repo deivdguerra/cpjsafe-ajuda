@@ -1,0 +1,187 @@
+[
+  {
+    "categoria": "Primeiros Passos",
+    "pergunta": "O que é e para que serve o DW SAFER?",
+    "resposta": "Plataforma de cofre digital para armazenar, gerenciar e controlar certificados digitais e credenciais com segurança, rastreabilidade e governança."
+  },
+  {
+    "categoria": "Primeiros Passos",
+    "pergunta": "Quem deve utilizar o DW SAFER?",
+    "resposta": "Escritorios de advocacia, departamentos juridicos e empresas."
+  },
+  {
+    "categoria": "Primeiros Passos",
+    "pergunta": "Quais são os pré-requisitos para utilização do DW SAFER?",
+    "resposta": "Internet, Chrome ou Edge e credenciais validas cadastradas."
+  },
+  {
+    "categoria": "Primeiros Passos",
+    "pergunta": "Como acessar o painel de administração do DW SAFER?",
+    "resposta": "Acesse https://portal.dwsafer.com.br com e-mail e senha ou SSO."
+  },
+  {
+    "categoria": "Certificados",
+    "pergunta": "Como inserir um novo certificado digital?",
+    "resposta": "Gestão de acessos > Identidades de acesso > Cadastrar identidade."
+  },
+  {
+    "categoria": "Certificados",
+    "pergunta": "Como atualizar um certificado digital?",
+    "resposta": "Localize o titular e utilize Atualizar certificado."
+  },
+  {
+    "categoria": "Certificados",
+    "pergunta": "Como alterar credenciais de acesso?",
+    "resposta": "Gestão de acessos > Identidades de acesso > Gerir acessos > Editar credencial."
+  },
+  {
+    "categoria": "Certificados",
+    "pergunta": "Como editar, excluir ou desativar credenciais?",
+    "resposta": "Gerir acessos > selecione portal > Ações."
+  },
+  {
+    "categoria": "Portais",
+    "pergunta": "Como vincular dados de acesso de um tribunal?",
+    "resposta": "Gerir acessos > Adicionar portal e cadastrar credenciais."
+  },
+  {
+    "categoria": "Grupos",
+    "pergunta": "O que são grupos de acesso?",
+    "resposta": "Estruturas que definem permissões e regras de segurança."
+  },
+  {
+    "categoria": "Grupos",
+    "pergunta": "Como criar e configurar grupos de acesso?",
+    "resposta": "Gestão de acesso > Grupos de acesso."
+  },
+  {
+    "categoria": "Grupos",
+    "pergunta": "Quais permissões podem ser configuradas?",
+    "resposta": "Peticionamento e assinatura digital de documentos."
+  },
+  {
+    "categoria": "Segurança",
+    "pergunta": "É possível aplicar regras de segurança?",
+    "resposta": "Sim. Horários, IPs, domínios, URLs e notificações."
+  },
+  {
+    "categoria": "Peticionamento",
+    "pergunta": "É possível realizar protocolo utilizando o DW SAFER?",
+    "resposta": "Sim, se a permissão de peticionamento estiver ativa."
+  },
+  {
+    "categoria": "Consulta",
+    "pergunta": "É possível acesso apenas para consulta?",
+    "resposta": "Sim, removendo a permissão de peticionamento."
+  },
+  {
+    "categoria": "Assinatura",
+    "pergunta": "Como ativar assinatura digital de documentos?",
+    "resposta": "Habilite Assinatura de documentos no grupo de acesso."
+  },
+  {
+    "categoria": "Setores",
+    "pergunta": "É possível criar setores?",
+    "resposta": "Sim. Gestão de acesso > Setores > Criar setor."
+  },
+  {
+    "categoria": "Usuários",
+    "pergunta": "Como realizar o cadastro de usuários?",
+    "resposta": "Manual ou em lote por planilha."
+  },
+  {
+    "categoria": "Usuários",
+    "pergunta": "Como funciona a expiração de sessão?",
+    "resposta": "Nunca, diária, 7, 15 ou 30 dias."
+  },
+  {
+    "categoria": "Usuários",
+    "pergunta": "Como localizar um usuário?",
+    "resposta": "Gestão de acessos > Todos os usuários e utilizar filtros."
+  },
+  {
+    "categoria": "Usuários",
+    "pergunta": "Como alterar um usuário licenciado?",
+    "resposta": "Todos os usuários > Editar."
+  },
+  {
+    "categoria": "Usuários",
+    "pergunta": "Como incluir novos portais para usuários?",
+    "resposta": "Todos os usuários > Adicionar portais."
+  },
+  {
+    "categoria": "Usuários",
+    "pergunta": "Como revogar usuários?",
+    "resposta": "Todos os usuários > Revogar usuário."
+  },
+  {
+    "categoria": "Portais",
+    "pergunta": "Como acessar os portais?",
+    "resposta": "Autentique na extensão com código enviado por e-mail."
+  },
+  {
+    "categoria": "Portais",
+    "pergunta": "O que é o código MFA de seis dígitos?",
+    "resposta": "Mecanismo de autenticação multifator para alguns tribunais."
+  },
+  {
+    "categoria": "Relatórios",
+    "pergunta": "Como visualizar controle de acessos?",
+    "resposta": "Use o módulo de relatórios e filtros."
+  },
+  {
+    "categoria": "Segurança",
+    "pergunta": "É possível receber alertas?",
+    "resposta": "Sim, para acessos indevidos e vencimento de certificados."
+  },
+  {
+    "categoria": "Acesso",
+    "pergunta": "Como redefinir a senha?",
+    "resposta": "Utilize Esqueci minha senha no portal."
+  },
+  {
+    "categoria": "Assinatura",
+    "pergunta": "Como realizar assinatura digital?",
+    "resposta": "Selecione certificado, anexe documento e assine."
+  },
+  {
+    "categoria": "Suporte",
+    "pergunta": "Como acionar suporte?",
+    "resposta": "safer@dwsafer.com.br ou WhatsApp."
+  },
+  {
+    "categoria": "Financeiro",
+    "pergunta": "Como acesso minha fatura ou boleto?",
+    "resposta": "Portal do cliente > Financeiro > Faturas."
+  },
+  {
+    "categoria": "Financeiro",
+    "pergunta": "Como aumentar usuários ou certificados?",
+    "resposta": "Contato com financeiro DW LAW."
+  },
+  {
+    "categoria": "Financeiro",
+    "pergunta": "Como cancelar um serviço?",
+    "resposta": "Solicitação formal com 30 dias de antecedência."
+  },
+  {
+    "categoria": "Financeiro",
+    "pergunta": "Como contestar cobrança?",
+    "resposta": "Contatar financeiro@dwlaw.com.br."
+  },
+  {
+    "categoria": "LGPD",
+    "pergunta": "Como a DW LAW trata os dados?",
+    "resposta": "Atua conforme LGPD com criptografia e proteção."
+  },
+  {
+    "categoria": "LGPD",
+    "pergunta": "Posso solicitar exclusão dos dados?",
+    "resposta": "Sim, após encerramento contratual."
+  },
+  {
+    "categoria": "LGPD",
+    "pergunta": "As credenciais ficam seguras?",
+    "resposta": "Sim, armazenadas com criptografia."
+  }
+]

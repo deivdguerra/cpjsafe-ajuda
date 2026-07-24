@@ -1,0 +1,1 @@
+fetch("data/faq.json").then(r=>r.json()).then(d=>{window.d=d;render("")});function render(v){faq.innerHTML="";f(d,v).forEach(x=>faq.innerHTML+=`<div class=card><h3>${x.pergunta}</h3><small>${x.categoria}</small><p>${x.resposta}</p></div>`)};q.onkeyup=e=>render(e.target.value)

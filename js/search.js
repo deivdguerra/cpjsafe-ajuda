@@ -1,0 +1,1 @@
+function f(data,q){return data.filter(x=>JSON.stringify(x).toLowerCase().includes(q.toLowerCase()))}
